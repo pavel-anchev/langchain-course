@@ -1,5 +1,12 @@
+import os
+
+from dotenv import load_dotenv
+
+load_dotenv()
+
 def main():
-    print("Hello from langchain-course!")
+    key = os.getenv("MISTRAL_API_KEY")
+    print(f"My key is {key}")
 
 
 if __name__ == "__main__":
